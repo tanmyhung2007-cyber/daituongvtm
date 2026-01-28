@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tượng Đài Anh Hùng | Vũ Tuấn Minh</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary-color: #d32f2f;
+        --accent-color: #fbc02d;
+        --bg-color: #f4f4f9;
+        --text-color: #2c3e50;
+      }
+
+      body {
+        font-family: "Roboto", sans-serif;
+        background-color: var(--bg-color);
+        color: var(--text-color);
+        line-height: 1.6;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+      }
+
+      .container {
+        max-width: 900px;
+        width: 95%;
+        margin: 40px 0;
+        background: #fff;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        border-top: 10px solid var(--primary-color);
+        animation: slideUp 0.8s ease-out;
+      }
+
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .header-section {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .img-container {
+        position: relative;
+        display: inline-block;
+      }
+
+      .img-container img {
+        width: 250px;
+        height: 250px;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 5px solid var(--primary-color);
+        transition: all 0.4s ease;
+        cursor: pointer;
+      }
+
+      .img-container img:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(211, 47, 47, 0.4);
+      }
+
+      h1 {
+        font-family: "Montserrat", sans-serif;
+        color: var(--primary-color);
+        text-transform: uppercase;
+        margin: 15px 0 5px;
+      }
+
+      .nickname {
+        font-style: italic;
+        color: #7f8c8d;
+        font-size: 1.1em;
+      }
+
+      h2 {
+        border-bottom: 2px solid var(--primary-color);
+        display: inline-block;
+        padding-right: 20px;
+        color: var(--text-color);
+      }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        background: #fdf2f2;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .achievement-list {
+        padding: 0;
+        list-style: none;
+      }
+
+      .achievement-category {
+        font-weight: bold;
+        color: var(--primary-color);
+        margin-top: 15px;
+        font-size: 1.2em;
+      }
+
+      .achievement-item {
+        background: #fff;
+        margin: 5px 0;
+        padding: 10px;
+        border-left: 3px solid var(--accent-color);
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05);
+        transition: transform 0.2s;
+      }
+
+      .achievement-item:hover {
+        transform: translateX(10px);
+        background: #fffdf5;
+      }
+
+      .action-btn {
+        background: var(--primary-color);
+        color: white;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 30px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-top: 20px;
+        transition: 0.3s;
+      }
+
+      .action-btn:hover {
+        background: #b71c1c;
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header-section">
+        <div class="img-container">
+          <img
+            id="avatar"
+            src="file:///C:/Users/ANC/Desktop/IMG_0022.JPG"
+            alt="Chân Dung Đại Tướng"
+          />
+        </div>
+        <h1>Anh Hùng Vũ Tuấn Minh</h1>
+        <p class="nickname" id="typing-text"></p>
+      </div>
+
+      <hr />
+
+      <h2>Tất cả thông tin</h2>
+      <div class="info-grid">
+        <p><strong>📍 Quê quán:</strong> Nam Định</p>
+        <p><strong>📅 Năm sinh:</strong> 2007</p>
+        <p><strong>🎖️ Chức vụ:</strong> Đại Tướng</p>
+      </div>
+
+      <h2>Thành tựu vinh quang</h2>
+      <div class="achievement-list">
+        <div class="achievement-category">⭐ Với Đảng và Nhà nước</div>
+        <div class="achievement-item">Nghệ Sĩ Nhân Dân</div>
+        <div class="achievement-item">Huân Chương Sao Vàng</div>
+        <div class="achievement-item">Huân Chương Lao Động Hạng Nhất</div>
+        <div class="achievement-item">Huy Hiệu 30 Năm Tuổi Đảng</div>
+
+        <div class="achievement-category">👮 Với Công An Nhân Dân</div>
+        <div class="achievement-item">Chiến Sĩ Thi Đua Xuất Sắc</div>
+        <div class="achievement-item">Anh Hùng Lực Lượng Vũ Trang Nhân Dân</div>
+        <div class="achievement-item">Bộ Trưởng Bộ Công An</div>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 50px">
+        <div>
+          <h2>Học Vấn</h2>
+          <ol>
+            <li>Học Viện Công Nghệ Bưu Chính Viễn Thông</li>
+            <li>Học Viện Cảnh Sát Nhân Dân (Thạc Sĩ)</li>
+          </ol>
+        </div>
+        <div>
+          <h2>Ngôn Ngữ</h2>
+          <ul>
+            <li>Tiếng Nga, Anh, Pháp, Ý</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="text-align: center">
+        <button class="action-btn" onclick="sayHello()">Chào Đại Tướng!</button>
+      </div>
+    </div>
+
+    <script>
+      const nicknames = [
+        "Minh Pro Vip",
+        "Minh Đại Tướng",
+        "Bộ Trưởng Bộ Công An",
+        "Anh Hùng Dân Tộc",
+      ];
+      let count = 0;
+      let index = 0;
+      let currentText = "";
+      let letter = "";
+
+      (function type() {
+        if (count === nicknames.length) {
+          count = 0;
+        }
+        currentText = nicknames[count];
+        letter = currentText.slice(0, ++index);
+
+        document.getElementById("typing-text").textContent = letter;
+        if (letter.length === currentText.length) {
+          count++;
+          index = 0;
+          setTimeout(type, 2000);
+        } else {
+          setTimeout(type, 100);
+        }
+      })();
+
+      function sayHello() {
+        alert(
+          "Chào Đại Tướng Vũ Tuấn Minh! Chúc ngài một ngày làm việc hiệu quả vì nhân dân!",
+        );
+      }
+      const avatar = document.getElementById("avatar");
+      avatar.onclick = function () {
+        const colors = ["#d32f2f", "#fbc02d", "#388e3c", "#1976d2"];
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+        avatar.style.borderColor = randomColor;
+      };
+    </script>
+  </body>
+</html>
